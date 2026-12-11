@@ -1,0 +1,11 @@
+D:\StudentAttendanceTracker\src\main\java\database\DatabaseConnection.java
+D:\StudentAttendanceTracker\src\main\java\exception\DuplicateStudentException.java
+D:\StudentAttendanceTracker\src\main\java\exception\InvalidAttendanceException.java
+D:\StudentAttendanceTracker\src\main\java\exception\StudentNotFoundException.java
+D:\StudentAttendanceTracker\src\main\java\gui\LoginFrame.java
+D:\StudentAttendanceTracker\src\main\java\gui\MainFrame.java
+D:\StudentAttendanceTracker\src\main\java\Main.java
+D:\StudentAttendanceTracker\src\main\java\model\Attendance.java
+D:\StudentAttendanceTracker\src\main\java\model\Student.java
+D:\StudentAttendanceTracker\src\main\java\service\AttendanceManager.java
+D:\StudentAttendanceTracker\src\main\java\service\AttendanceOperations.java
